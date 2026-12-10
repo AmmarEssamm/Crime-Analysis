@@ -1,19 +1,26 @@
-# Crime_Analysis
-### Overview
-Analyzed crime incident data to identify trends, high-risk areas, and temporal patterns
-using Python.
+# Crime Data Analysis
 
-### Tools
-- Python
-- pandas, NumPy
-- matplotlib, seaborn
+Where and when does crime concentrate? This exploratory analysis of crime incident data looks for the patterns that matter for urban safety: frequency over time, location distribution, and the areas at highest risk.
 
-### Key Skills Demonstrated
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Insight Generation
+## What the analysis covers
 
-### Outcome
-Delivered clear insights that demonstrate the ability to transform raw data into
-actionable information.
+- Crime frequency trends over time — when incidents peak
+- Location distribution — which areas carry the highest incident density
+- Time-related patterns (hour/day) that point to prevention windows
+- Correlation structure between incident attributes (heatmap) and category breakdowns
+
+## Data & tools
+
+- **Tools:** Python, pandas, NumPy, matplotlib, seaborn
+- **Data:** Los Angeles crime incidents, 2020–present (City of Los Angeles open data). Download `Crime_Data_from_2020_to_Present.csv` and place it at `data/Crime_Data_from_2020_to_Present.csv` before running.
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+jupyter notebook "Crime-Data Project.ipynb"
+```
+
+## Why it matters
+
+Hotspot and time-pattern analysis is the evidence base for patrol planning and prevention: it separates persistent risk areas from random noise, so resources go where incidents actually cluster.
